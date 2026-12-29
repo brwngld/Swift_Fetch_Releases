@@ -6,7 +6,7 @@ holds only the installers, not the source code.
 ## Install
 
 1. Open the [latest release](https://github.com/brwngld/Swift_Fetch_Releases/releases/latest).
-2. Under **Assets**, download `Swift Fetch Setup <version>.exe` and run it.
+2. Under **Assets**, download the file whose name ends in `.exe` and run it.
 
 If that page is empty, no version has been published yet.
 
